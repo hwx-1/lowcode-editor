@@ -1,3 +1,10 @@
+# lowcode-editor
+LowCode Editor｜可视化低代码页面搭建工具
+React + TypeScript + Zustand + Vite · 个人项目 · 在线演示 · GitHub
+	∙	设计并实现 Schema 驱动渲染引擎，页面结构以 JSON 形式存储，渲染层与数据层完全解耦，支持实时预览和序列化发布
+	∙	基于组件注册表（Registry Pattern）统一管理10+种组件，新增组件仅需注册一个配置对象，无需修改渲染逻辑
+	∙	实现基于历史栈的 Undo/Redo 系统（Ctrl+Z/Y），使用深拷贝隔离状态快照，配合 Zustand 实现跨组件状态同步
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
