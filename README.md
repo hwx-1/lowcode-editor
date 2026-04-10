@@ -2,7 +2,7 @@
 
   这是一个基于 React 和 TypeScript 构建的轻量级可视化低代码编辑器。项目摒弃了臃肿的第三方拖拽库，从零实现了一个纯粹的 Schema 驱动渲染引擎，重点展示了低代码平台底层的核心架构与设计模式。
 
- 在线演示：  [👉https://lowcode-editor-two.vercel.app/ 👈]( )
+ 在线演示：  👉[https://lowcode-editor-two.vercel.app/] 👈
 
 ---
 
