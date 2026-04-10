@@ -8,10 +8,10 @@
 
    🛠 技术栈
 
-     核心框架：  React 18 + TypeScript [cite: 129]
-     状态管理：  Zustand (处理跨组件状态与历史栈) [cite: 129]
-     构建工具：  Vite [cite: 129]
-     路由管理：  React Router DOM [cite: 6]
+     核心框架：  React 18 + TypeScript
+     状态管理：  Zustand (处理跨组件状态与历史栈)
+     构建工具：  Vite
+     路由管理：  React Router DOM
 
 ---
 
